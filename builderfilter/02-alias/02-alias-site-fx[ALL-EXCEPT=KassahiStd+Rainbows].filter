@@ -1,3 +1,5 @@
+Alias[CLASS_PICKUP_HINT]: %MAG_DBL_AFFIX_ITEM%
+Alias[SCORE_MID_COLOR]: %ORANGE%
 //-----------------------------------------------------------------------------------
 // SITE FX: per-rule minimap icon / sound / frame tags for shared segments.
 // Hiim (and Phil777) segments add these inline; the Kassahi bucket's aliases already
@@ -11,6 +13,7 @@
 // SITE_FX: condition flag for the few rules that only exist in one style (wss / cwss stack tag).
 Alias[SITE_FX]: TRUE
 
+Alias[DISP_DEMONIC_CUBE]: %PD2_MATS%
 // cwss frame
 Alias[DISP_CWSS]: %MAP-0A%%SOUNDID-4715%%GEN_TOP_RARE%
 // iwss frame

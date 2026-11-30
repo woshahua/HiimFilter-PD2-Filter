@@ -1,5 +1,5 @@
 // Consumable labels are LBL_* aliases: Hiim/Phil777 values in 02-alias/02-alias-site-fx[ALL-EXCEPT=KassahiStd],
-// Kassahi-bucket values (issue #982 labels) in 02-alias-site-fx[ONLY=KassahiStd]. Show/hide logic is shared.
+// Kassahi-bucket values (issue #982 labels) in 02-alias-site-fx[ONLY=KassahiStd].
 //-----------------------------------------------------------------------------------
 // CONSUMABLES
 //-----------------------------------------------------------------------------------
@@ -36,7 +36,7 @@ ItemDisplay[hp4]: %LBL_HP4_1%
 ItemDisplay[hp5 FILTLVL<3]: %LBL_HP5_1%
 ItemDisplay[hp5 FILTLVL<5]: %LBL_HP5_2%
 ItemDisplay[PHIL777_LOOK hp5]: %LBL_HP5_2%
-ItemDisplay[hp5]: %LBL_HP5_3%// Never hidden by level: the in-game menu controls potion visibility
+ItemDisplay[hp5]: %LBL_HP5_3%
 
 // Show MP Pots
 ItemDisplay[mp1]: %LBL_MP1_1%
@@ -46,7 +46,7 @@ ItemDisplay[mp4]: %LBL_MP4_1%
 ItemDisplay[mp5 FILTLVL<3]: %LBL_MP5_1%
 ItemDisplay[mp5 FILTLVL<5]: %LBL_MP5_2%
 ItemDisplay[PHIL777_LOOK mp5]: %LBL_MP5_2%
-ItemDisplay[mp5]: %LBL_MP5_3%// Never hidden by level: the in-game menu controls potion visibility
+ItemDisplay[mp5]: %LBL_MP5_3%
 
 // Other Potion Tooltips
 // Stamina

@@ -1,3 +1,5 @@
+Alias[CLASS_PICKUP_HINT]: %PX-20%%DOT-97%%NAME%
+Alias[SCORE_MID_COLOR]: %GOLD%
 //-----------------------------------------------------------------------------------
 // SITE FX: per-rule minimap icon / sound / frame tags for shared segments.
 // Hiim (and Phil777) segments add these inline; the Kassahi bucket's aliases already
@@ -11,8 +13,9 @@
 // SITE_FX: condition flag for the few rules that only exist in one style (wss / cwss stack tag).
 Alias[SITE_FX]: FALSE
 
+Alias[DISP_DEMONIC_CUBE]: %PD2_MATS% %WHITE%✦
 // cwss frame
-Alias[DISP_CWSS]: %WSS_SHARD%
+Alias[DISP_CWSS]: %WSS_SHARD% %BLUE%✦
 // iwss frame
 Alias[DISP_IWSS]: %WSS_SHARD%
 // lmal decoration
@@ -80,8 +83,8 @@ Alias[VENDOR_GOLD_TAG]: %ORANGE%• %WHITE%$
 // Runes: El-Fal framed as low (Lem is RUNE_MID_LOW)
 Alias[RUNE_LOW_RANGE]: (RUNE<20)
 // Mystery names
-Alias[MYSTERY_COLOR]: %RED%
-Alias[MYSTERY_UNI_LABEL]: %RED%Mystery
+Alias[MYSTERY_COLOR]: %TEAL%
+Alias[MYSTERY_UNI_LABEL]: %TEAL%Mystery
 Alias[MYSTERY_TOP_NAME]: GG Mystery
 Alias[MYSTERY_QTY]: (QTY=1)
 // Rejuvs
@@ -91,25 +94,25 @@ Alias[REJUV_FULL_LABEL]: %PURPLE%° %WHITE%Juice %PURPLE%°
 //-----------------------------------------------------------------------------------
 // CONSUMABLE / QUEST LABELS: Kassahi-bucket values (used by 05-utility/11-Potions and 13-QuestItems)
 //-----------------------------------------------------------------------------------
-Alias[LBL_ISC_1]: %DARK_GREEN%· %RED%id
-Alias[LBL_TSC_1]: %DARK_GREEN%· %BLUE%tp
+Alias[LBL_ISC_1]: %LIGHT_GRAY%· %CORAL%id
+Alias[LBL_TSC_1]: %LIGHT_GRAY%· %TEAL%tp
 Alias[LBL_TBK_1]: %RED%Low qty %NAME%
-Alias[LBL_IBK_1]: %RED%· %WHITE%id Tome
-Alias[LBL_TBK_2]: %BLUE%· %WHITE%tp Tome
-Alias[LBL_HP1_1]: %RED%° %WHITE%1 %RED%°
-Alias[LBL_HP2_1]: %RED%° %WHITE%2 %RED%°
-Alias[LBL_HP3_1]: %RED%° %WHITE%3 %RED%°
-Alias[LBL_HP4_1]: %RED%° %WHITE%4 %RED%°
-Alias[LBL_HP5_1]: %RED%° %WHITE%5 %RED%°
-Alias[LBL_HP5_2]: %RED%° %WHITE%h %RED%°
-Alias[LBL_HP5_3]: %RED%° %WHITE%h %RED%°
-Alias[LBL_MP1_1]: %BLUE%° %WHITE%1 %BLUE%°
-Alias[LBL_MP2_1]: %BLUE%° %WHITE%2 %BLUE%°
-Alias[LBL_MP3_1]: %BLUE%° %WHITE%3 %BLUE%°
-Alias[LBL_MP4_1]: %BLUE%° %WHITE%4 %BLUE%°
-Alias[LBL_MP5_1]: %BLUE%° %WHITE%5 %BLUE%°
-Alias[LBL_MP5_2]: %BLUE%° %WHITE%m %BLUE%°
-Alias[LBL_MP5_3]: %BLUE%° %WHITE%m %BLUE%°
+Alias[LBL_IBK_1]: %CORAL%· %WHITE%id Tome
+Alias[LBL_TBK_2]: %TEAL%· %WHITE%tp Tome
+Alias[LBL_HP1_1]: %CORAL%° %WHITE%1 %CORAL%°
+Alias[LBL_HP2_1]: %CORAL%° %WHITE%2 %CORAL%°
+Alias[LBL_HP3_1]: %CORAL%° %WHITE%3 %CORAL%°
+Alias[LBL_HP4_1]: %CORAL%° %WHITE%4 %CORAL%°
+Alias[LBL_HP5_1]: %CORAL%° %WHITE%5 %CORAL%°
+Alias[LBL_HP5_2]: %CORAL%° %WHITE%h %CORAL%°
+Alias[LBL_HP5_3]: %CORAL%° %WHITE%h %CORAL%°
+Alias[LBL_MP1_1]: %TEAL%° %WHITE%1 %TEAL%°
+Alias[LBL_MP2_1]: %TEAL%° %WHITE%2 %TEAL%°
+Alias[LBL_MP3_1]: %TEAL%° %WHITE%3 %TEAL%°
+Alias[LBL_MP4_1]: %TEAL%° %WHITE%4 %TEAL%°
+Alias[LBL_MP5_1]: %TEAL%° %WHITE%5 %TEAL%°
+Alias[LBL_MP5_2]: %TEAL%° %WHITE%m %TEAL%°
+Alias[LBL_MP5_3]: %TEAL%° %WHITE%m %TEAL%°
 Alias[LBL_VPS_1]: %SAGE%· %WHITE%s %SAGE%·{%GRAY%(Time Stack)%NL%%WHITE%For 30s%NL%%TAN%Infinite Stamina:}
 Alias[LBL_YPS_1]: %GREEN%° %WHITE%a %GREEN%°{Good Luck on Rathma}
 Alias[LBL_YPS_2]: %GREEN%° %WHITE%a %GREEN%°{%NAME%%CL%%BLUE%Reward: Tainted World Stone Shard (Annihilus Corruption)%CL%%GRAY%---------%CL%%ORANGE%Hellfire Torch%CL%%ORANGE%Trang-Oul's Jawbone %WHITE%- drops from any undead enemy%CL%%ORANGE%Splinter of the Void %WHITE%- drops from Shadow of Mendeln map event%CL%%GRAY%Materials:%CL%%GRAY%--------%CL%%PURPLE%Overcap 25% T0 / 33% T2 Res%CL%%GREEN%Psn 85% T0 / 90% T2 | PLR 100% T0 / 150% T2%CL%%BLUE%Cold 85% T0 / 90% T2 %RED%Fire 85% T0 / T2%CL%%WHITE%Recommended Resistance:%CL%%GRAY%--------%CL%%GOLD%Voidstone - Rathma boss fight}

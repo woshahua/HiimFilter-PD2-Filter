@@ -45,7 +45,7 @@ ItemDisplay[lucd]: %ORANGE%Flesh of Malic%CONTINUE%
 
 // PROJECT DIABLO 2 ITEMS
 ItemDisplay[(rid OR rtp OR rkey) INVENTORY]: %RED%%NAME%%CONTINUE%
-ItemDisplay[wss]: %RED%Worldstone%CONTINUE%
+ItemDisplay[wss]: %PURPLE%Worldstone%CONTINUE%
 ItemDisplay[iwss]: %RED%Catalyst%CONTINUE%
 // EARS
 ItemDisplay[ivea]: %GOLD%Assassin Ear%CONTINUE%
@@ -89,36 +89,36 @@ ItemDisplay[GEM=5 GEMTYPE>0]: %NAME%O%CONTINUE%
 ItemDisplay[(crfc OR crfp OR crfs OR crfb OR crfh OR crfu OR crfv)]: %NAME%@%CONTINUE%
 
 // RUNE NAMES (issue #982; continues in 01-Kassahi_item-names-4c)
-ItemDisplay[RUNE=01]: %ORANGE%El%CONTINUE%
-ItemDisplay[RUNE=02]: %ORANGE%Eld%CONTINUE%
-ItemDisplay[RUNE=03]: %ORANGE%Tir%CONTINUE%
-ItemDisplay[RUNE=04]: %ORANGE%Nef%CONTINUE%
-ItemDisplay[RUNE=05]: %ORANGE%Eth%CONTINUE%
-ItemDisplay[RUNE=06]: %ORANGE%Ith%CONTINUE%
-ItemDisplay[RUNE=07]: %ORANGE%Tal%CONTINUE%
-ItemDisplay[RUNE=08]: %ORANGE%Ral%CONTINUE%
-ItemDisplay[RUNE=09]: %ORANGE%Ort%CONTINUE%
-ItemDisplay[RUNE=10]: %ORANGE%Thul%CONTINUE%
-ItemDisplay[RUNE=11]: %ORANGE%Amn%CONTINUE%
-ItemDisplay[RUNE=12]: %ORANGE%Sol%CONTINUE%
-ItemDisplay[RUNE=13]: %ORANGE%Shael%CONTINUE%
-ItemDisplay[RUNE=14]: %ORANGE%Dol%CONTINUE%
-ItemDisplay[RUNE=15]: %ORANGE%Hel%CONTINUE%
-ItemDisplay[RUNE=16]: %ORANGE%Io%CONTINUE%
-ItemDisplay[RUNE=17]: %ORANGE%Lum%CONTINUE%
-ItemDisplay[RUNE=18]: %ORANGE%Ko%CONTINUE%
-ItemDisplay[RUNE=19]: %ORANGE%Fal%CONTINUE%
-ItemDisplay[RUNE=20]: %ORANGE%Lem%CONTINUE%
-ItemDisplay[RUNE=21]: %ORANGE%Pul%CONTINUE%
-ItemDisplay[RUNE=22]: %ORANGE%Um%CONTINUE%
-ItemDisplay[RUNE=23]: %ORANGE%Mal%CONTINUE%
-ItemDisplay[RUNE=24]: %ORANGE%Ist%CONTINUE%
-ItemDisplay[RUNE=25]: %ORANGE%Gul%CONTINUE%
-ItemDisplay[RUNE=26]: %RED%Vex%CONTINUE%
-ItemDisplay[RUNE=27]: %RED%Ohm%CONTINUE%
-ItemDisplay[RUNE=28]: %RED%Lo%CONTINUE%
-ItemDisplay[RUNE=29]: %RED%Sur%CONTINUE%
-ItemDisplay[RUNE=30]: %RED%Ber%CONTINUE%
-ItemDisplay[RUNE=31]: %RED%Jah%CONTINUE%
-ItemDisplay[RUNE=32]: %RED%Cham%CONTINUE%
-ItemDisplay[RUNE=33]: %RED%Zod%CONTINUE%
+ItemDisplay[RUNE=01]: %LIGHT_GRAY%El%CONTINUE%
+ItemDisplay[RUNE=02]: %LIGHT_GRAY%Eld%CONTINUE%
+ItemDisplay[RUNE=03]: %LIGHT_GRAY%Tir%CONTINUE%
+ItemDisplay[RUNE=04]: %LIGHT_GRAY%Nef%CONTINUE%
+ItemDisplay[RUNE=05]: %LIGHT_GRAY%Eth%CONTINUE%
+ItemDisplay[RUNE=06]: %LIGHT_GRAY%Ith%CONTINUE%
+ItemDisplay[RUNE=07]: %LIGHT_GRAY%Tal%CONTINUE%
+ItemDisplay[RUNE=08]: %LIGHT_GRAY%Ral%CONTINUE%
+ItemDisplay[RUNE=09]: %LIGHT_GRAY%Ort%CONTINUE%
+ItemDisplay[RUNE=10]: %LIGHT_GRAY%Thul%CONTINUE%
+ItemDisplay[RUNE=11]: %LIGHT_GRAY%Amn%CONTINUE%
+ItemDisplay[RUNE=12]: %LIGHT_GRAY%Sol%CONTINUE%
+ItemDisplay[RUNE=13]: %LIGHT_GRAY%Shael%CONTINUE%
+ItemDisplay[RUNE=14]: %LIGHT_GRAY%Dol%CONTINUE%
+ItemDisplay[RUNE=15]: %LIGHT_GRAY%Hel%CONTINUE%
+ItemDisplay[RUNE=16]: %LIGHT_GRAY%Io%CONTINUE%
+ItemDisplay[RUNE=17]: %LIGHT_GRAY%Lum%CONTINUE%
+ItemDisplay[RUNE=18]: %LIGHT_GRAY%Ko%CONTINUE%
+ItemDisplay[RUNE=19]: %LIGHT_GRAY%Fal%CONTINUE%
+ItemDisplay[RUNE=20]: %SAGE%Lem%CONTINUE%
+ItemDisplay[RUNE=21]: %SAGE%Pul%CONTINUE%
+ItemDisplay[RUNE=22]: %SAGE%Um%CONTINUE%
+ItemDisplay[RUNE=23]: %SAGE%Mal%CONTINUE%
+ItemDisplay[RUNE=24]: %SAGE%Ist%CONTINUE%
+ItemDisplay[RUNE=25]: %SAGE%Gul%CONTINUE%
+ItemDisplay[RUNE=26]: %TEAL%Vex%CONTINUE%
+ItemDisplay[RUNE=27]: %TEAL%Ohm%CONTINUE%
+ItemDisplay[RUNE=28]: %TEAL%Lo%CONTINUE%
+ItemDisplay[RUNE=29]: %TEAL%Sur%CONTINUE%
+ItemDisplay[RUNE=30]: %TEAL%Ber%CONTINUE%
+ItemDisplay[RUNE=31]: %TEAL%Jah%CONTINUE%
+ItemDisplay[RUNE=32]: %TEAL%Cham%CONTINUE%
+ItemDisplay[RUNE=33]: %TEAL%Zod%CONTINUE%

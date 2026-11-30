@@ -5,7 +5,7 @@ Cube will state current filter version & chosen filter level information.
 
 **Always hidden regardless of level:** Inferior items, ears, small gold piles, junk 10s (after CLVL 80), HP and MP potions 1–4 (after CLVL 80), throwing, stamina, thawing and oil potions
 
-**HP5 / MP5 potions and full rejuvs are never hidden by filter level** — show or hide the potions with the in-game potion settings.
+Use the in-game potion settings to hide more potions.
 
 * **0: Off** — Filter disabled, all items visible.
 
@@ -33,12 +33,12 @@ Cube will state current filter version & chosen filter level information.
   * Bad-rolled small, large and grand charms hidden on the ground
 
 * **6: Stricter** — Everything from level 5, plus:
+  * All healing and mana potions and small rejuvenation potions (35%) are hidden on the ground. Full rejuvenation potions remain visible through level 10.
   * 0-star unidentified uniques and sets hidden
 
 * **7: Extremely Strict**
   * 1-star unidentified uniques and sets hidden (2-star and up shown)
   * Magic jewels below item level 85 hidden; item level 85+ jewels (double affix) kept through level 10
-  * Small rejuvs hidden
   * Unidentified rare gloves, sorceress orbs, druid pelts and barbarian helms hidden
   * Last crafting bases hidden (magic ETH Ghost Glaive, Ogre Maul and similar)
 
@@ -61,3 +61,15 @@ Cube will state current filter version & chosen filter level information.
 * **11: No Items Out of Town** — Extreme clutter removal. Almost nothing shows outside of town.
   * Only desecrated items, slammed items, and runeword bases visible outside town - in case of miss click
   * Tradeoff: you will miss nearly everything — intended for carry runs, group content, or testing
+
+## Armor scores
+
+Kassahi uses Hiim's slot scores for identified rare and crafted helms, circlets, gloves, belts, body armor, shields, and boots. Class helms use the helm score. Necromancer heads use the shield score.
+
+The ground label shows the score. In the inventory, the tooltip shows the score and slot. The color uses the score rounded to a whole point. Scores that round to 3 or 4 appear in gold. Scores that round to 5 or more appear in purple. Lower scores have no label.
+
+## Label colors
+
+The Tokyo Mist palette uses light gray for low rune names, sage for mid runes, and teal for high runes. Rune numbers and crafting base stars are blue. Worldstone Shards are purple. A marked regular pickup has one star before its name. A major pickup has one star on each side. Both styles use the same counts. Examples of major pickups include Vex through Zod, 3- and 4-star unique or set bases, and Larzuk's Puzzlebox.
+
+Map tooltips use teal for experience and gold for magic find. Coral marks a reroll suggestion. The red [DOLLS] tag marks a Stygian Dolls map. The warning spells out the monster name in white.

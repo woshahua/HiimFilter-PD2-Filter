@@ -1,5 +1,5 @@
 // RUNE NUMBER, MAP NAMES & MAP TIERS (issue #982; directly above the quantity tag in 01-Kassahi_item-names-5)
-ItemDisplay[RUNE>0]: %NAME% %GREEN%%RUNENUM%%CONTINUE%
+ItemDisplay[RUNE>0]: %NAME% %BLUE%%RUNENUM%%CONTINUE%
 ItemDisplay[t11]: Ruins of Viz-Jun%CONTINUE%
 ItemDisplay[t12]: Horazon's Memory%CONTINUE%
 ItemDisplay[t13]: Bastion Keep%CONTINUE%

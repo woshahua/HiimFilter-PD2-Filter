@@ -21,7 +21,7 @@ ItemDisplay[PHIL777_STYLE RUNE>0 QTY>1]: %NAME% %QTY_TAG%%CONTINUE%{%NAME%}
 // Low rune frames. RUNE_LOW_RANGE: Phil777 = El-Lem (1-20); Kassahi bucket = El-Fal (1-19, Lem is RUNE_MID_LOW below).
 // Valuable Crafting rune callout - set defined as CRAFTING_RUNES_SET in 02-alias/04-alias-economy-values
 ItemDisplay[RUNE_LOW_RANGE CRAFTING_RUNES_SET]: %RUNE_CRAFT%%CONTINUE%
-// Filter level 9+: RUNE_LOW_STRICT (Kassahi bucket only: no frame, number only)
+// Filter level 9+: RUNE_LOW_STRICT (Kassahi only: one starburst on visible low runes)
 ItemDisplay[RUNE_LOW_RANGE !CRAFTING_RUNES_SET (FILTLVL<9 OR PHIL777_STYLE)]: %RUNE_LOW%%CONTINUE%
 ItemDisplay[!PHIL777_STYLE RUNE_LOW_RANGE !CRAFTING_RUNES_SET FILTLVL>8]: %RUNE_LOW_STRICT%%CONTINUE%
 

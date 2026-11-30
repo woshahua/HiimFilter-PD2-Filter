@@ -1,0 +1,2 @@
+// The shared potion rules already hide HP1-4 and MP1-4 at this level.
+ItemDisplay[GROUND FILTLVL>5 (hp5 OR mp5 OR rvs)]:

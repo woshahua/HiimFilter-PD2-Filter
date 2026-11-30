@@ -1,11 +1,11 @@
 // Meme rune names 26-33 (from 02-alias/04-alias-kassahi-meme). Kept after the standard rune
 // names in 01-Kassahi_item-names-4 and before the rune number in 01-Kassahi_item-names-4c.
-// Red like the standard Vex-Zod names.
-ItemDisplay[RUNE=26]: %RED%Vex%CONTINUE%
-ItemDisplay[RUNE=27]: %RED%Ohm%CONTINUE%
-ItemDisplay[RUNE=28]: %RED%LoL%CONTINUE%
-ItemDisplay[RUNE=29]: %RED%SuS%CONTINUE%
-ItemDisplay[RUNE=30]: %RED%Beer%CONTINUE%
-ItemDisplay[RUNE=31]: %RED%Jah%CONTINUE%
-ItemDisplay[RUNE=32]: %RED%Scam%CONTINUE%
-ItemDisplay[RUNE=33]: %RED%Zod%CONTINUE%
+// Use the standard high rune color.
+ItemDisplay[RUNE=26]: %TEAL%Vex%CONTINUE%
+ItemDisplay[RUNE=27]: %TEAL%Ohm%CONTINUE%
+ItemDisplay[RUNE=28]: %TEAL%LoL%CONTINUE%
+ItemDisplay[RUNE=29]: %TEAL%SuS%CONTINUE%
+ItemDisplay[RUNE=30]: %TEAL%Beer%CONTINUE%
+ItemDisplay[RUNE=31]: %TEAL%Jah%CONTINUE%
+ItemDisplay[RUNE=32]: %TEAL%Scam%CONTINUE%
+ItemDisplay[RUNE=33]: %TEAL%Zod%CONTINUE%
