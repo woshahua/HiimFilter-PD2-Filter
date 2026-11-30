@@ -3,7 +3,7 @@ Cube will state current filter version & chosen filter level information.
 
 **This breakdown applies to `Kassahi.filter` for a level 86+ character in Hell** (several rules relax for lower character levels and difficulties).
 
-Flawless gems show the word `Flawless` in the gem color. Basic magic and rare drops use plain labels. Marked drops show matching rainbow `<.>` groups on both sides of the name. Worldstone Shards show one group per side. High-priority drops such as Vex and eligible item-level 85+ rare chest bases with a four-socket maximum show two. Top-priority drops such as rare unidentified circlets, Ber, and four-star uniques show three.
+Flawless gems show the word `Flawless` in the gem color. Basic magic and rare drops use plain labels. Marked drops show matching rainbow `<<.>>` groups on both sides of the name. Worldstone Shards show one group per side. High-priority drops such as Vex and eligible item-level 85+ rare chest bases with a four-socket maximum show two. Top-priority drops such as rare unidentified circlets, Ber, and four-star uniques show three.
 
 **Always hidden regardless of level:** Inferior items, ears, small gold piles, junk 10s (after CLVL 80), HP and MP potions 1–4 (after CLVL 80), throwing, stamina, thawing and oil potions
 
