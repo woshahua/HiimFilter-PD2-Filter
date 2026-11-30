@@ -2,14 +2,7 @@
 
 // Gem / infusion names and the quantity tag are set in 03-unidformatting/01-Kassahi_item-names-4
 
-// Formatting for flawless highlighting
-ItemDisplay[GEM=4 GEMTYPE=1]: %FLAW_GEM1%%CONTINUE%
-ItemDisplay[GEM=4 GEMTYPE=2]: %FLAW_GEM2%%CONTINUE%
-ItemDisplay[GEM=4 GEMTYPE=3]: %FLAW_GEM3%%CONTINUE%
-ItemDisplay[GEM=4 GEMTYPE=4]: %FLAW_GEM4%%CONTINUE%
-ItemDisplay[GEM=4 GEMTYPE=5]: %FLAW_GEM5%%CONTINUE%
-ItemDisplay[GEM=4 GEMTYPE=6]: %FLAW_GEM6%%CONTINUE%
-ItemDisplay[GEM=4 GEMTYPE=7]: %FLAW_GEM7%%CONTINUE%
+// Flawless gem minimap markers
 ItemDisplay[GEM=4 GEMTYPE<7 FILTLVL<8]: %PX-20%%NAME%%CONTINUE%
 ItemDisplay[GEM=4 GEMTYPE=7 FILTLVL<9]: %PX-20%%NAME%%CONTINUE%
 

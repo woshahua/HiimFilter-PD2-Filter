@@ -18,7 +18,7 @@ Cube will state current filter version & chosen filter level information.
 
 **This breakdown applies to `Kassahi.filter` for a level 86+ character in Hell** (several rules relax for lower character levels and difficulties).
 
-One multicolor `«·»` marks a regular pickup. High-priority drops show `«·»` before the name and `<.>` after it.
+Flawless gems show the word `Flawless` in the gem color. Basic magic and rare drops use plain labels. Selected pickups such as Worldstone Shards show one multicolor `«·»`. High-priority drops show `«·»` before the name and `<.>` after it.
 
 **Always hidden regardless of level:** Inferior items, ears, small gold piles, junk 10s (after CLVL 80), HP and MP potions 1–4 (after CLVL 80), throwing, stamina, thawing and oil potions
 
