@@ -7,3 +7,6 @@
 // icon (MAP-9B) on every filter level; 12-Unid_MagRare drops the frame above FILTLVL 6.
 ItemDisplay[MAG jew !ID FILTLVL<11 ILVL>84]: %MAG_DBL_AFFIX_ITEM%
 
+// Highlight eligible four-socket bases before the shared rare armor rules.
+ItemDisplay[!ID RARE CHEST MAXSOCKETS=4 ILVL>84 (ALVL>74 OR ILVL>86) FILTLVL<11]: %TIER-8%%PX-20%%DOT-6D%%MAJOR_MARK_LEFT% %NAME% %MAJOR_MARK_RIGHT%
+ItemDisplay[!ID RARE !DIN SHIELD MAXSOCKETS=4 ILVL>84 FILTLVL<9]: %TIER-2%%PX-20%%DOT-6D%%MAJOR_MARK_LEFT% %NAME% %MAJOR_MARK_RIGHT%
