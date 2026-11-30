@@ -13,9 +13,9 @@ Alias[SCORE_MID_COLOR]: %GOLD%
 // SITE_FX: condition flag for the few rules that only exist in one style (wss / cwss stack tag).
 Alias[SITE_FX]: FALSE
 
-Alias[DISP_DEMONIC_CUBE]: %PD2_MATS% %WHITE%✦
+Alias[DISP_DEMONIC_CUBE]: %MATERIAL_DROP_FX%%MAJOR_MARK_LEFT% %NAME% %MAJOR_MARK_RIGHT%
 // cwss frame
-Alias[DISP_CWSS]: %WSS_SHARD% %BLUE%✦
+Alias[DISP_CWSS]: %SHARD_DROP_FX%%MAJOR_MARK_LEFT% %NAME% %MAJOR_MARK_RIGHT%
 // iwss frame
 Alias[DISP_IWSS]: %WSS_SHARD%
 // lmal decoration

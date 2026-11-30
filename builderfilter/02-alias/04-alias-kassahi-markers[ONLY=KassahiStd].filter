@@ -1,0 +1,7 @@
+// Use the Phil777 frame characters for Kassahi ground labels.
+Alias[PICKUP_MARK]: %TEAL%«%PURPLE%·%BLUE%»
+Alias[MAJOR_MARK_LEFT]: %RED%«%ORANGE%·%YELLOW%»
+Alias[MAJOR_MARK_RIGHT]: %GREEN%«%TEAL%·%PURPLE%»
+
+Alias[SHARD_DROP_FX]: %SOUNDID-4715%%PX-9B%%DOT-0A%
+Alias[MATERIAL_DROP_FX]: %SOUNDID-4715%%PX-9B%%DOT-62%
