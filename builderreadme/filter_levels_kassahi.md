@@ -3,7 +3,7 @@ Cube will state current filter version & chosen filter level information.
 
 **This breakdown applies to `Kassahi.filter` for a level 86+ character in Hell** (several rules relax for lower character levels and difficulties).
 
-Flawless gems show the word `Flawless` in the gem color. Basic magic and rare drops use plain labels. Standard pickups show one purple at sign on each side, as in `@|: WSS :|@`. High-priority drops add a teal at sign, as in `@@|: Vex :|@@`. Eligible item-level 85+ rare chest bases with a four-socket maximum use the same frame. Top-priority drops add an orange at sign, as in `@@@|: Ber :|@@@`. Unidentified rare circlets and four-star uniques also use this frame.
+Flawless gems show the word `Flawless` in the gem color. Basic magic and rare drops use plain labels. Standard pickups show purple contacts, as in `|: WSS :|`. High-priority drops add two at signs per side, as in `@@|: Vex :|@@`. Eligible item-level 85+ rare chest bases with a four-socket maximum use the same frame. Top-priority drops add an orange at sign, as in `@@@|: Ber :|@@@`. Unidentified rare circlets and four-star uniques also use this frame.
 
 **Always hidden regardless of level:** Inferior items, ears, small gold piles, junk 10s (after CLVL 80), HP and MP potions 1–4 (after CLVL 80), throwing, stamina, thawing and oil potions
 

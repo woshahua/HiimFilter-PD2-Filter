@@ -1,10 +1,10 @@
-// Add one at sign per pickup tier outside the mirrored contacts.
+// Reserve at signs for high-priority and top-priority drops.
 Alias[TOP_MARK_LEFT]: %ORANGE%@%MAJOR_MARK_LEFT%
 Alias[TOP_MARK_RIGHT]: %MAJOR_MARK_RIGHT%%ORANGE%@
-Alias[MAJOR_MARK_LEFT]: %TEAL%@%PICKUP_MARK_LEFT%
-Alias[MAJOR_MARK_RIGHT]: %PICKUP_MARK_RIGHT%%TEAL%@
-Alias[PICKUP_MARK_LEFT]: %PURPLE%@|:
-Alias[PICKUP_MARK_RIGHT]: %PURPLE%:|@
+Alias[MAJOR_MARK_LEFT]: %TEAL%@%PURPLE%@%PICKUP_MARK_LEFT%
+Alias[MAJOR_MARK_RIGHT]: %PICKUP_MARK_RIGHT%%PURPLE%@%TEAL%@
+Alias[PICKUP_MARK_LEFT]: %PURPLE%|:
+Alias[PICKUP_MARK_RIGHT]: %PURPLE%:|
 
 Alias[SHARD_DROP_FX]: %SOUNDID-4715%%PX-9B%%DOT-0A%
 Alias[MATERIAL_DROP_FX]: %SOUNDID-4715%%PX-9B%%DOT-62%
