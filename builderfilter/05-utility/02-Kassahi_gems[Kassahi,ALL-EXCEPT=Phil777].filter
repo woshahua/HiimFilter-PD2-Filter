@@ -6,14 +6,8 @@
 ItemDisplay[GEM=4 GEMTYPE<7 FILTLVL<8]: %PX-20%%NAME%%CONTINUE%
 ItemDisplay[GEM=4 GEMTYPE=7 FILTLVL<9]: %PX-20%%NAME%%CONTINUE%
 
-// Formatting for perfect highlighting
-ItemDisplay[GEM=5 GEMTYPE=1]: %PERF_GEM1%%CONTINUE%
-ItemDisplay[GEM=5 GEMTYPE=2]: %PERF_GEM2%%CONTINUE%
-ItemDisplay[GEM=5 GEMTYPE=3]: %PERF_GEM3%%CONTINUE%
-ItemDisplay[GEM=5 GEMTYPE=4]: %PERF_GEM4%%CONTINUE%
-ItemDisplay[GEM=5 GEMTYPE=5]: %PERF_GEM5%%CONTINUE%
-ItemDisplay[GEM=5 GEMTYPE=6]: %PERF_GEM6%%CONTINUE%
-ItemDisplay[GEM=5 GEMTYPE=7]: %PERF_GEM7%%CONTINUE%
+// Perfect gem minimap marker
+ItemDisplay[GEM=5 GEMTYPE~1-7]: %DOT-20%%NAME%%CONTINUE%
 
 // Formatting for Infusion highlighting
 ItemDisplay[crfc]: %INFUSION1%%CONTINUE%

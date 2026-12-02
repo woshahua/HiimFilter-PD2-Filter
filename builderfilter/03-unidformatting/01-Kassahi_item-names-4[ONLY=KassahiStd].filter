@@ -81,16 +81,21 @@ ItemDisplay[GEM=4 GEMTYPE=4]: %RED%Flawless%CONTINUE%
 ItemDisplay[GEM=4 GEMTYPE=5]: %BLUE%Flawless%CONTINUE%
 ItemDisplay[GEM=4 GEMTYPE=6]: %YELLOW%Flawless%CONTINUE%
 ItemDisplay[GEM=4 GEMTYPE=7]: %LIGHT_GRAY%Flawless%CONTINUE%
-ItemDisplay[GEM=5]: %WHITE%Perfect%CONTINUE%
+ItemDisplay[GEM=5 GEMTYPE=1]: %PURPLE%Perfect%CONTINUE%
+ItemDisplay[GEM=5 GEMTYPE=2]: %WHITE%Perfect%CONTINUE%
+ItemDisplay[GEM=5 GEMTYPE=3]: %GREEN%Perfect%CONTINUE%
+ItemDisplay[GEM=5 GEMTYPE=4]: %RED%Perfect%CONTINUE%
+ItemDisplay[GEM=5 GEMTYPE=5]: %BLUE%Perfect%CONTINUE%
+ItemDisplay[GEM=5 GEMTYPE=6]: %YELLOW%Perfect%CONTINUE%
+ItemDisplay[GEM=5 GEMTYPE=7]: %LIGHT_GRAY%Perfect%CONTINUE%
 ItemDisplay[(crfb OR crfc OR crfh OR crfs OR crfu OR crfp OR crfv)]: %GOLD%Infusion%CONTINUE%
-ItemDisplay[((GEMTYPE=1 GEM=5) OR (crfc))]: %NAME% %PURPLE%%CONTINUE%
-ItemDisplay[((GEMTYPE=2 GEM=5) OR (crfp))]: %NAME% %WHITE%%CONTINUE%
-ItemDisplay[((GEMTYPE=3 GEM=5) OR (crfs))]: %NAME% %GREEN%%CONTINUE%
-ItemDisplay[((GEMTYPE=4 GEM=5) OR (crfb))]: %NAME% %RED%%CONTINUE%
-ItemDisplay[((GEMTYPE=5 GEM=5) OR (crfh))]: %NAME% %BLUE%%CONTINUE%
-ItemDisplay[((GEMTYPE=6 GEM=5) OR (crfu))]: %NAME% %YELLOW%%CONTINUE%
-ItemDisplay[((GEMTYPE=7 GEM=5) OR (crfv))]: %NAME% %LIGHT_GRAY%%CONTINUE%
-ItemDisplay[GEM=5 GEMTYPE>0]: %NAME%O%CONTINUE%
+ItemDisplay[crfc]: %NAME% %PURPLE%%CONTINUE%
+ItemDisplay[crfp]: %NAME% %WHITE%%CONTINUE%
+ItemDisplay[crfs]: %NAME% %GREEN%%CONTINUE%
+ItemDisplay[crfb]: %NAME% %RED%%CONTINUE%
+ItemDisplay[crfh]: %NAME% %BLUE%%CONTINUE%
+ItemDisplay[crfu]: %NAME% %YELLOW%%CONTINUE%
+ItemDisplay[crfv]: %NAME% %LIGHT_GRAY%%CONTINUE%
 ItemDisplay[(crfc OR crfp OR crfs OR crfb OR crfh OR crfu OR crfv)]: %NAME%@%CONTINUE%
 
 // RUNE NAMES (issue #982; continues in 01-Kassahi_item-names-4c)
