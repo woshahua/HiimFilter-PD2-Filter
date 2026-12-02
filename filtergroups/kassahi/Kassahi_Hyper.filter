@@ -9,7 +9,7 @@ ItemDisplayFilterName[]: ÿc8Extremely Strict+
 ItemDisplayFilterName[]: ÿc1High roller
 ItemDisplayFilterName[]: ÿc13 Min Mapper
 ItemDisplayFilterName[]: ÿc1No Items Out of Town
-ItemDisplay[box]: %NAME%{Send Feedback via PD2 Discord #lootfilter%CL%Last updated December 1st%CL%Season 14 - build 272%CL%Kassahi - Hyper -}%CONTINUE%
+ItemDisplay[box]: %NAME%{Send Feedback via PD2 Discord #lootfilter%CL%Last updated December 2nd%CL%Season 14 - build 272%CL%Kassahi - Hyper -}%CONTINUE%
 Alias[IN_TOWN]: (MAPID=1 OR MAPID=40 OR MAPID=75 OR MAPID=103 OR MAPID=109)
 ItemDisplay[box FILTLVL=0]: %NAME%{%NAME% OFF}%CONTINUE%
 ItemDisplay[box FILTLVL=1]: %NAME%{%NAME% Campaign (1)}%CONTINUE%
@@ -392,8 +392,8 @@ Alias[CATALYST_SHARD_MARKET_RANGE]: 0.45 - 0.5 HR
 Alias[LARZUK_PUZZLEBOX_MARKET_RANGE]: 0.45 - 0.5 HR
 Alias[LARZUK_PUZZLEPIECE_MARKET_RANGE]: 0.15 - 0.3 HR
 Alias[DEMONIC_CUBE_MARKET_RANGE]: 1 - 1.25 HR
-Alias[TOP_MARK_LEFT]: %ORANGE%@%MAJOR_MARK_LEFT%
-Alias[TOP_MARK_RIGHT]: %MAJOR_MARK_RIGHT%%ORANGE%@
+Alias[TOP_MARK_LEFT]: %ORANGE%@@%TEAL%@@%PURPLE%@@%PICKUP_MARK_LEFT%
+Alias[TOP_MARK_RIGHT]: %PICKUP_MARK_RIGHT%%PURPLE%@@%TEAL%@@%ORANGE%@@
 Alias[MAJOR_MARK_LEFT]: %TEAL%@%PURPLE%@%PICKUP_MARK_LEFT%
 Alias[MAJOR_MARK_RIGHT]: %PICKUP_MARK_RIGHT%%PURPLE%@%TEAL%@
 Alias[PICKUP_MARK_LEFT]: %PURPLE%|:
